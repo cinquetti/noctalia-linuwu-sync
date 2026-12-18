@@ -1,0 +1,12 @@
+id = "sqt/linuwu-rgb-sync"
+name = "Linuwu RGB Sync"
+version = "1.0.0"
+description = "Synchronizes Linuwu-Sense keyboard RGB with Noctalia's primary color."
+author = "Cinquetti"
+license = "MIT"
+plugin_api = 31
+tags = ["theme", "hardware", "rgb"]
+
+[[service]]
+id = "sync"
+entry = "src/service.luau"
